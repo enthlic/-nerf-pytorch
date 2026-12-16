@@ -1,0 +1,17 @@
+# 数据与训练产物（体积大，不进仓库）
+data/
+logs/
+train.log
+*.tar
+*.zip
+
+# 环境与缓存
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 编辑器 / 本机临时文件
+.vscode/
+demo.ipynb
+新建文件夹/
