@@ -2,6 +2,21 @@
 
 **注意**：这台笔记本是给 Colab 写的（路径 `/content`、依赖 CUDA）。本机没有 NVIDIA 显卡，**不要在本机 VS Code 里直接跑**，训练跑不动。
 
+## 从 GitHub 克隆（Colab）
+
+仓库：<https://github.com/enthlic/-nerf-pytorch>
+
+在 Colab 新建 notebook 后：
+
+```python
+%cd /content
+!git clone https://github.com/enthlic/-nerf-pytorch.git nerf-repro
+%cd /content/nerf-repro
+```
+
+- 仓库目前是私有的：直接 clone 会被要求登录，需改用 PAT，或先在 GitHub 仓库设置里改成 Public。
+- 本仓库只含复现说明、notebook 与脚本；上游代码 yenchenlin/nerf-pytorch 和 lego 数据由 notebook 第 1、2 节自动克隆、下载。
+
 - 浏览器路线：`NeRF_colab.ipynb` 上传 Colab / Kaggle，选 T4 GPU，从上到下执行。
 - VS Code 路线：Remote-SSH 连一台带 NVIDIA 的 Linux 机器（AutoDL 等），上传本目录后 `bash run_nerf_all.sh`（全分辨率加 `FULL=1`）。脚本自行装依赖、下数据、训练、渲染、算指标。
 
